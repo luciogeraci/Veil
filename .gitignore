@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Veil
+.DS_Store
+screenshots/
+*.db
